@@ -4,7 +4,7 @@
 
 Lista **completa y exhaustiva** de todo lo que se debería cubrir en una **guía completa de monitorización del hardware de un ordenador:**
 
-## 🧠 1. CPU (Procesador)
+## 🤯 1. CPU (Procesador)
 
 - Uso total (%) y por núcleo
 - Frecuencia actual (MHz/GHz) por núcleo
